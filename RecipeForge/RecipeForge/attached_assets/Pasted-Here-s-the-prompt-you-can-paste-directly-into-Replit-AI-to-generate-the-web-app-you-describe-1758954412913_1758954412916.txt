@@ -1,0 +1,82 @@
+Here’s the **prompt** you can paste directly into **Replit AI** to generate the web app you described.
+
+---
+
+### 🚀 Prompt for Replit AI
+
+Build a **React.js web application** with **CSS styling** that has **four major pages**:
+
+1. **Login / Sign-up Page**
+
+   * Use **Supabase Auth** for secure login/sign-up.
+   * Support both **patients** and **doctors**.
+   * Patients log in to upload prescriptions/reports.
+   * Doctors log in to consult patients.
+
+2. **Home Page** (Main Dashboard)
+
+   * Show **About Us** section: describe the AI-driven healthcare assistant.
+
+   * Show **Advantages**:
+
+     * Easy-to-understand medical reports
+     * Prescription validation
+     * 24/7 doctor consultation
+     * Medicine purchase & reminders
+
+   * Integrate two functional sections here:
+     a) **Prescription Analysis** → Use a free API (e.g., OpenAI API free-tier or HuggingFace Inference API) to **simplify prescriptions/reports into plain language**.
+     b) **Prescription Correctness Check** → Use **Google Cloud Healthcare API** to validate whether the prescription is valid and safe.
+
+   * Highlight these **Key Features on Home Page** with buttons/cards:
+
+     1. **Connect with Doctors 24/7** (via **myUpchar Live Consult API** or **Gupshup Healthcare AI Chatbot API**)
+     2. **Nearby Hospitals/Pharmacies** (via **Google Places API** or **Geoapify Places API**)
+     3. **Medication Purchase Links** (via **GoodRx Price Comparison API**)
+
+   * Display results in a **clean, card-based layout** with icons.
+
+3. **Analysis Page** (inside Home Page as a section)
+
+   * Upload a prescription/report file.
+   * Call the chosen **free AI API** (e.g., HuggingFace Summarization or OpenAI free tier).
+   * Display simplified explanation + highlight abnormal values in red.
+
+4. **Prescription Validation Page** (inside Home Page as another section)
+
+   * Input prescription text.
+   * Call **Google Cloud Healthcare API**.
+   * Display a **validation result card** (Safe / Needs Review).
+
+---
+
+### UI/UX Requirements:
+
+* **Navigation bar** → Links to *Home*, *Analysis*, *Doctor Connect*, *Logout*.
+* **Responsive design** (mobile + desktop).
+* **CSS** → Use modern styles: gradient backgrounds, rounded cards, hover effects.
+* **Recharts/Chart.js** → Show health timeline visualization.
+* Use **icons** (e.g., stethoscope, pill, hospital) for clarity.
+
+---
+
+### Tech Stack:
+
+* **Frontend**: React.js (with functional components + hooks)
+* **Styling**: CSS (custom, no Tailwind)
+* **Auth**: Supabase (login/sign-up)
+* **AI APIs**:
+
+  * Analysis → Free AI API (HuggingFace or OpenAI free tier)
+  * Prescription Correctness → Google Cloud Healthcare API
+* **Doctor Connect**: myUpchar or Gupshup API
+* **Nearby Hospitals**: Google Places API or Geoapify API
+* **Medication Purchase**: GoodRx API
+
+---
+
+⚡ *Generate the complete React.js project with the above features and structure, ready to run in Replit.*
+
+---
+
+Do you want me to also **add dummy API response examples** (mock data) in the prompt so Replit AI can fill in placeholders even if you don’t have the API keys ready?
